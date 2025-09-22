@@ -1,0 +1,11 @@
+__init__.py → inicializa la app de Flask
+
+routes.py → maneja las rutas (URLs)
+
+models.py → define las tablas de la base de datos
+
+templates/ → contiene las páginas HTML
+
+static/ → contiene CSS, JS e imágenes
+
+run.py → archivo para ejecutar la app

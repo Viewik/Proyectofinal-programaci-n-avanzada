@@ -1,0 +1,18 @@
+PopcornHour/
+│
+├── app/
+│   ├── __init__.py
+│   ├── routes.py
+│   ├── models.py
+│   ├── templates/
+│   │   ├── index.html
+│   │   ├── login.html
+│   │   └── signup.html
+│   └── static/
+│       ├── css/
+│       ├── js/
+│       └── images/
+│
+├── requirements.txt
+├── README.md
+└── run.py
